@@ -1,0 +1,11 @@
+<% content_for :title, @tag.name %>
+<p><%= link_to "← Volver", tags_path %></p>
+
+<h1>#<%= @tag.name %></h1>
+
+<% @posts.each do |post| %>
+  <div class="post-card">
+    <h2><%= link_to post.title, post %></h2>
+    <p class="meta">por <%= post.author.name %></p>
+  </div>
+<% end %>
